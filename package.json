@@ -21,8 +21,8 @@
     "@huggingface/transformers": "4.3.2",
     "@tailwindcss/vite": "4.3.5",
     "astro": "7.4.13",
-    "daisyui": "5.8.1",
-    "mediabunny": "1.66.2",
+    "daisyui": "5.8.3",
+    "mediabunny": "1.66.5",
     "tailwindcss": "4.3.5"
   },
   "devDependencies": {
@@ -31,6 +31,6 @@
     "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
